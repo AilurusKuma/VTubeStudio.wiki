@@ -51,7 +51,7 @@ VTube Studioを実行するには、PC (Windows7以降)またはMax (10.14 Mojav
     * iPhone X, XR, XS (無印およびMax)
     * iPhone 11, 12またはそれ以降 (無印, ProおよびPro Max),
     * iPad Pro (第3, 第4世代以降)
-  * また、FaceIDを搭載していないが、Apple A12 (またはそれ以降の) Bionic Chipを搭載してデバイスにも対応しています。
+  * また、FaceIDを搭載していないが、Apple A12 (またはそれ以降の) Bionic Chipを搭載したデバイスにも対応しています。
     * iPhone SE 2020
     * iPad (第8世代)
 
