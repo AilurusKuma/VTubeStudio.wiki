@@ -1,17 +1,15 @@
 [[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/logo/vts_logo_with_name.png|alt="VTube Studio Logo"|width=630px]]](https://github.com/DenchiSoft/VTubeStudio/wiki)
 
-Welcome to the **VTube Studio Manual**!!
+**VTube Studio マニュアル** へようこそ!!
 
-VTube Studio is an app available for **[iPhone/iPad](https://apps.apple.com/us/app/vtube-studio/id1511435444)**, **[Android](https://play.google.com/store/apps/details?id=com.denchi.vtubestudio)**, **[macOS](https://store.steampowered.com/app/1325860/VTube_Studio/)** and **[Windows](https://store.steampowered.com/app/1325860/VTube_Studio/)**. The app uses your smartphone or webcam to track your face and animate a [Live2D Cubism Model](https://www.live2d.com/en/) accordingly. 3D models are not supported. The model is shown directly on your phone or on your PC by streaming the face-tracking data over your local network from your phone to your PC/Mac.
+VTube Studio は **[iPhone/iPad](https://apps.apple.com/us/app/vtube-studio/id1511435444)**, **[Android](https://play.google.com/store/apps/details?id=com.denchi.vtubestudio)**, **[macOS](https://store.steampowered.com/app/1325860/VTube_Studio/)** および **[Windows](https://store.steampowered.com/app/1325860/VTube_Studio/)** で利用可能なアプリです。 このアプリはスマートフォンやウェブカメラを使用してあなたの顔をトラッキングし、それに基づいて[Live2D Cubism モデル](https://www.live2d.com/)を動かします。 3Dモデルはサポートしていません。 モデルはスマホで直接表示するか、フェイストラッキングデータをスマホからローカルネットワーク経由でPC/MacにストリーミングすることでPC上で表示されます。
 
-Wanna see some examples? Just search ["VTube Studio" on Twitter](https://twitter.com/search?q=VTube%20Studio&f=video).
+使用例を見てみたいですか? [Twitter で "VTube Studio"](https://twitter.com/search?q=VTube%20Studio&f=video) を検索してみてください。
 
-This online manual contains information about all features of VTube Studio, as well as a few tutorials. Please scroll down and choose a topic from the main menu.
+このオンラインマニュアルには VTuber Studioのすべての機能に関する情報と、いくつかのチュートリアルが含まれます。下にスクロールして、メインメニューからトピックを選択してください。
 
-**This manual is also available in Chinese:**  <br>
+**このマニュアルは中国語でも利用できます:**  <br>
 **本手册也有中文版本，由@Elegetic 与 @genthz 翻译，详见：**  <br><br>
 https://github.com/Elegetic/VTubeStudio/wiki
 
 [[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png)
-
-
