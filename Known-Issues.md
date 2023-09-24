@@ -1,9 +1,9 @@
-This is a list of known issues/bugs in the current version of VTube Studio
+これはVTube Stidioの現在のバージョンにおける既知の問題・バグのリストです。
 
-# Unsupported Device: Samsung S22 (any type)
+# 非対応端末: Samsung S22 (全種類)
+使用されているトラッキングライブラリとの互換性がないため、Samsung S22端末ではフェイストラッキングが機能しません。
+このライブラリは既に廃止されているため、この問題を修正することはできません。
 
-Due to an incompatibility with the used tracking library, face tracking will not work on Samsung S22 devices. The library has since been discontinued, so there is nothing I can do to fix this.
+私は常に代替となるライブラリを探しており、代わりが見つかり次第、互換性を復活させたいと考えています。
 
-I am always looking for replacements for that library, so as soon as I find something, I hope to restore compatibility.
-
-Currently I am looking into bringing Google Mediapipe to the Android version.
+現在、Google MediapipeをAndroidバージョンで導入することを検討しています。
